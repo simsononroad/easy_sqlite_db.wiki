@@ -1,16 +1,4 @@
 # English
-### Install
-- Linux/mac:
-    1. Visit the `https://github.com/simsononroad/easy_sqlite_db/releases/tag/0.1` url
-    2. Download the `start.sh` file to the folder where you want to work
-    3. give `run as program` to the `start.sh`
-    4. run in the terminal whit the `./start.sh` command
-
-- Windows:
-    1. Visit the `https://github.com/simsononroad/easy_sqlite_db/releases/tag/w0.1` url
-    2. Download the `start.bat` file to the folder where you want to work
-    4. run the `start.bat` file
-
 
 ### usage
 
@@ -84,17 +72,6 @@ function call: `[variable name].[function name](function parameters)`
 
 
 # Magyar
-### Telepítés
-- Linux/mac:
-    1. Látogass el a `https://github.com/simsononroad/easy_sqlite_db/releases/tag/0.1` URL-re
-    2. Töltsd le a `start.sh` fájlt abba a mappába, ahol dolgozni szeretnél
-    3. Adj futtatási jogosultságot a `start.sh` fájlnak
-    4. Futtasd a terminálban a `./start.sh` parancs segítségével
-
-- Windows:
-    1. Látogass el a `https://github.com/simsononroad/easy_sqlite_db/releases/tag/w0.1` URL-re
-    2. Töltsd le a `start.bat` fájlt abba a mappába, ahol dolgozni szeretnél
-    3. Futtasd a `start.bat` fájlt
 
 ### Használat
 
