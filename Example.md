@@ -27,3 +27,11 @@ database.delete_row(table_name="tabla1", condition="name='Jack'")
 infos = database.get_db_info("tabla1", coloumn_name=["name", "age"])
 
 ```
+## templates:
+```
+temp = templates(db_name="temp.db", debug_mode=True)
+
+temp.shop()
+temp.chat()
+temp.login()
+```
